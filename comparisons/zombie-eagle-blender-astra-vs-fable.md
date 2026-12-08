@@ -1,6 +1,6 @@
 # Zombie Eagle in Blender: GPT-6 Astra vs Fable
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/zombie-eagle-blender-astra-vs-fable
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/zombie-eagle-blender-astra-vs-fable
 
 GPT-6 Astra and Fable 5.2 each build a zombie eagle creature in Blender from the same prompt.
 
@@ -115,6 +115,6 @@ A short report: triangle count, texture sets and sizes, GLB size.
 > the wildest part? it's not even finished yet
 
 ---
-[Original post](https://x.com/maxt3chno/status/2119896698281467952) by @maxt3chno · added to EvalCases on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/zombie-eagle-blender-astra-vs-fable)
+[Original post](https://x.com/maxt3chno/status/2119896698281467952) by @maxt3chno · added to VibeBench on 2026-11-09 · [View on evalcases.com](https://www.evalcases.com/cases/zombie-eagle-blender-astra-vs-fable)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-astra-cases/issues/new)._

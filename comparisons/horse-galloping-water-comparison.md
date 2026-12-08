@@ -1,6 +1,6 @@
 # Horse Galloping Through Water Comparison
 
-> ▶ **See it on EvalCases:** https://www.evalcases.com/cases/horse-galloping-water-comparison
+> ▶ **See it on VibeBench:** https://www.evalcases.com/cases/horse-galloping-water-comparison
 
 Four models animate a horse galloping through a lake; Hydrogen's came out as a blocky black voxel horse.
 
@@ -49,6 +49,6 @@ Four models animate a horse galloping through a lake; Hydrogen's came out as a b
 > Which horse would you pick?
 
 ---
-[Original post](https://x.com/SamgreyAi/status/2122440859891409372) by @SamgreyAi · added to EvalCases on 2026-11-16 · [View on evalcases.com](https://www.evalcases.com/cases/horse-galloping-water-comparison)
+[Original post](https://x.com/SamgreyAi/status/2122440859891409372) by @SamgreyAi · added to VibeBench on 2026-11-16 · [View on evalcases.com](https://www.evalcases.com/cases/horse-galloping-water-comparison)
 
 _The prompt and output belong to the original author. Want it removed? [Open an issue](https://github.com/evalcases/awesome-gpt-6-astra-cases/issues/new)._
