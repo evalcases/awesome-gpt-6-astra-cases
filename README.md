@@ -12,7 +12,7 @@ The best real-world GPT-6 Astra outputs people posted, picked by [EvalCases](htt
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/spider-man-swinging-through-neon-city-game"><img src="assets/thumbs/spider-man-swinging-through-neon-city-game.jpg" width="200" alt="Spider-Man game swinging through a neon city at sunset"></a><br><a href="cases/spider-man-swinging-through-neon-city-game.md">Spider-Man game swinging through a neon city at sunset</a> · 👍 814</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/spider-man-swinging-through-neon-city-game"><img src="assets/thumbs/spider-man-swinging-through-neon-city-game.jpg" width="200" alt="Spider-Man game swinging through a neon city at sunset"></a><br><a href="cases/spider-man-swinging-through-neon-city-game.md">Spider-Man game swinging through a neon city at sunset</a> · 👍 826</td>
 </tr>
 </table>
 
