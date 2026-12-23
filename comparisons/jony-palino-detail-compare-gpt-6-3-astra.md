@@ -9,7 +9,7 @@ Side-by-side detail comparison including GPT-6.3 Astra Max, GPT-6 Astra, and Gem
 | Models | [GPT-6.3 Astra](https://github.com/evalcases/awesome-gpt-6-3-astra-cases) vs [GPT-6 Astra](../README.md) vs [Gemini 4 Carbon](https://github.com/evalcases/awesome-gemini-4-carbon-cases) |
 | Category | [Comparisons](https://www.evalcases.com/categories/comparison), [3D objects](https://www.evalcases.com/categories/object-3d) |
 | Author | [@jony_palino](https://x.com/jony_palino) |
-| Original post | 16k views · 153 likes · 6 reposts · 22 bookmarks · 9 replies (as of 2026-12-22) |
+| Original post | 16k views · 153 likes · 6 reposts · 22 bookmarks · 9 replies (as of 2026-12-23) |
 
 ## Side-by-side output
 

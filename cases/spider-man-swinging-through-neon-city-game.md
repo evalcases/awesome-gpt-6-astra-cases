@@ -9,7 +9,7 @@ A Spider-Man game where the hero swings between skyscrapers over a neon city at 
 | Model | [GPT-6 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@Nexoxh](https://x.com/Nexoxh) |
-| Original post | 99k views · 826 likes · 39 reposts · 164 bookmarks · 62 replies (as of 2026-12-22) |
+| Original post | 99k views · 824 likes · 39 reposts · 163 bookmarks · 62 replies (as of 2026-12-23) |
 
 ## Output
 
