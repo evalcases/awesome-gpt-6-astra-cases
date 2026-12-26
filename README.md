@@ -20,7 +20,7 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/spider-man-swinging-through-neon-city-game"><img src="assets/thumbs/spider-man-swinging-through-neon-city-game.jpg" width="200" alt="Spider-Man game swinging through a neon city at sunset"></a><br><a href="cases/spider-man-swinging-through-neon-city-game.md">Spider-Man game swinging through a neon city at sunset</a> · 👍 825</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/spider-man-swinging-through-neon-city-game"><img src="assets/thumbs/spider-man-swinging-through-neon-city-game.jpg" width="200" alt="Spider-Man game swinging through a neon city at sunset"></a><br><a href="cases/spider-man-swinging-through-neon-city-game.md">Spider-Man game swinging through a neon city at sunset</a> · 👍 823</td>
 </tr>
 </table>
 
