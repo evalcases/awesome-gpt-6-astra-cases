@@ -16,11 +16,12 @@ Copy-ready prompts verified on evalcases.com — click **Copy full prompt** on a
 - **[Full prompt included] Pelican on a Zebra on a Horse SVG** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/pelican-zebra-horse-svg-comparison)
 - **[Full prompt included] Two-Stroke Engine** — Comparison · [View & copy prompt](https://www.evalcases.com/cases/carbon-two-stroke-engine)
 
-## Cases (1)
+## Cases (2)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/spider-man-swinging-through-neon-city-game"><img src="assets/thumbs/spider-man-swinging-through-neon-city-game.jpg" width="200" alt="Spider-Man game swinging through a neon city at sunset"></a><br><a href="cases/spider-man-swinging-through-neon-city-game.md">Spider-Man game swinging through a neon city at sunset</a> · 👍 825</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/snowstorm-drive-home-game"><img src="assets/thumbs/snowstorm-drive-home-game.jpg" width="200" alt="Driving Home at 4 AM Through a Snowstorm"></a><br><a href="cases/snowstorm-drive-home-game.md">Driving Home at 4 AM Through a Snowstorm</a> · 👍 72</td>
 </tr>
 </table>
 
