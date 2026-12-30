@@ -9,7 +9,7 @@ GPT-6 Astra made a driving game seen from inside a car at 4 AM in a snowstorm, w
 | Model | [GPT-6 Astra](../README.md) |
 | Category | [Games](https://www.evalcases.com/categories/game) |
 | Author | [@0xpeepai](https://x.com/0xpeepai) |
-| Original post | 5.9k views · 72 likes · 1 reposts · 114 bookmarks · 0 replies (as of 2026-12-29) |
+| Original post | 6.4k views · 72 likes · 1 reposts · 91 bookmarks · 0 replies (as of 2026-12-30) |
 
 ## Output
 
